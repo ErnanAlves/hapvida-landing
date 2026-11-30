@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plano odontológico Hapvida | CRIE Assessoria</title>
+<meta name="description" content="Cotação grátis de plano odontológico Hapvida para você, sua família ou sua empresa, com atendimento pelo WhatsApp. CRIE Assessoria, representante de vendas autorizado da Hapvida.">
+<link rel="canonical" href="https://www.crieassessoria.com.br/odonto">
+<meta name="theme-color" content="#13233F">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="CRIE Assessoria">
+<meta property="og:title" content="Plano odontológico Hapvida">
+<meta property="og:description" content="Cotação grátis pelo WhatsApp com a CRIE Assessoria, representante de vendas autorizado da Hapvida.">
+<meta property="og:url" content="https://www.crieassessoria.com.br/odonto">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/config.js" defer></script>
+<script src="/assets/site.js" defer></script>
+</head>
+<body data-pagina="odonto">
+<a class="pular" href="#cotacao">Pular para o formulário de cotação</a>
+
+<header class="topo">
+  <div class="wrap topo__linha">
+    <a class="marca" href="/" aria-label="CRIE Assessoria, página inicial"><span class="marca__nome">CRIE</span> <span class="marca__sub">Assessoria</span></a>
+    <p class="autorizado">Representante de vendas autorizado da Hapvida</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero escuro" aria-labelledby="titulo">
+    <div class="wrap hero__grade">
+      <div class="hero__texto">
+        <h1 id="titulo">Plano odontológico Hapvida para você e sua família</h1>
+        <p class="hero__lead">Também para empresas e MEI. Mande seus dados e receba a cotação no WhatsApp.</p>
+        <div class="preco" data-preco hidden>
+          <p class="preco__rotulo">A partir de</p>
+          <p class="preco__valor"><span data-preco-valor></span><span class="preco__mes">por mês</span></p>
+          <p class="preco__condicao" data-preco-condicao></p>
+        </div>
+      </div>
+
+      <div class="hero__form">
+        <div class="cartao" id="cotacao" data-cartao>
+          <h2 class="cartao__titulo">Receba sua cotação no WhatsApp</h2>
+          <p class="cartao__ajuda">Leva menos de 1 minuto e não tem compromisso.</p>
+
+          <form class="form" method="post" action="/api/lead" data-form-cotacao data-produto="odonto" novalidate>
+            <input type="hidden" name="produto_base" value="odonto">
+
+            <div class="campo">
+              <label for="nome">Seu nome</label>
+              <input id="nome" name="nome" type="text" autocomplete="name" autocapitalize="words" maxlength="120" required aria-describedby="erro-nome">
+              <p class="campo__erro" id="erro-nome" data-erro="nome" hidden></p>
+            </div>
+
+            <div class="campo">
+              <label for="telefone">WhatsApp com DDD</label>
+              <input id="telefone" name="telefone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(DDD) 91234-5678" maxlength="20" required aria-describedby="erro-telefone">
+              <p class="campo__erro" id="erro-telefone" data-erro="telefone" hidden></p>
+            </div>
+
+            <fieldset class="campo grupo" data-grupo-perfil aria-describedby="erro-perfil">
+              <legend>O plano é para</legend>
+              <div class="opcoes">
+                <label class="opcao"><input type="radio" name="perfil" value="pf" required><span>Para mim ou minha família</span></label>
+                <label class="opcao"><input type="radio" name="perfil" value="empresa"><span>Para minha empresa ou MEI</span></label>
+              </div>
+              <p class="campo__erro" id="erro-perfil" data-erro="perfil" hidden></p>
+            </fieldset>
+
+            <div class="campo" data-campo-cnpj hidden>
+              <label for="cnpj">CNPJ <span class="opcional">(opcional)</span></label>
+              <input id="cnpj" name="cnpj" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="18" aria-describedby="dica-cnpj erro-cnpj">
+              <p class="campo__dica" id="dica-cnpj">Com ele, conferimos as regras para a sua empresa.</p>
+              <p class="campo__erro" id="erro-cnpj" data-erro="cnpj" hidden></p>
+            </div>
+
+            <div class="campo">
+              <label for="vidas">Quantas pessoas vão entrar no plano?</label>
+              <select id="vidas" name="vidas" required aria-describedby="erro-vidas">
+                <option value="">Escolha</option>
+                <option value="1">Só eu</option>
+                <option value="2">2 pessoas</option>
+                <option value="3">3 pessoas</option>
+                <option value="4">4 pessoas</option>
+                <option value="5">5 pessoas</option>
+                <option value="6-10">6 a 10 pessoas</option>
+                <option value="11-29">11 a 29 pessoas</option>
+                <option value="30+">30 ou mais</option>
+              </select>
+              <p class="campo__erro" id="erro-vidas" data-erro="vidas" hidden></p>
+            </div>
+
+            <div class="campo-duplo">
+              <div class="campo">
+                <label for="cidade">Cidade</label>
+                <input id="cidade" name="cidade" type="text" autocomplete="address-level2" maxlength="80" required aria-describedby="erro-cidade">
+                <p class="campo__erro" id="erro-cidade" data-erro="cidade" hidden></p>
+              </div>
+              <div class="campo">
+                <label for="uf">Estado</label>
+                <select id="uf" name="uf" autocomplete="address-level1" required aria-describedby="erro-uf">
+                  <option value="">UF</option>
+                  <option>AC</option><option>AL</option><option>AP</option><option>AM</option><option>BA</option>
+                  <option>CE</option><option>DF</option><option>ES</option><option>GO</option><option>MA</option>
+                  <option>MT</option><option>MS</option><option>MG</option><option>PA</option><option>PB</option>
+                  <option>PR</option><option>PE</option><option>PI</option><option>RJ</option><option>RN</option>
+                  <option>RS</option><option>RO</option><option>RR</option><option>SC</option><option>SP</option>
+                  <option>SE</option><option>TO</option>
+                </select>
+                <p class="campo__erro" id="erro-uf" data-erro="uf" hidden></p>
+              </div>
+            </div>
+
+            <label class="marcar"><input type="checkbox" name="extra" value="1"><span>Quero cotar o plano de saúde também</span></label>
+
+            <input type="hidden" name="intencao" value="">
+
+            <div class="isca" aria-hidden="true">
+              <label for="website">Deixe este campo vazio</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="previa" data-previa hidden>
+              <p class="previa__rotulo">Vamos abrir seu WhatsApp com esta mensagem:</p>
+              <p class="previa__balao" data-previa-texto></p>
+            </div>
+
+            <button class="botao botao--zap" type="submit">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 11.5A8.5 8.5 0 0 1 7.4 18.9L3 20.5l1.2-4.7A8.5 8.5 0 1 1 20 11.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+              <span data-botao-texto>Receber cotação no WhatsApp</span>
+            </button>
+            <p class="form__nota">Usamos seus dados só para fazer a cotação e falar com você. Veja a <a href="/politica-de-privacidade">política de privacidade</a>.</p>
+          </form>
+
+          <div class="sucesso" data-sucesso tabindex="-1" hidden>
+            <p class="sucesso__titulo">Pronto, <span data-sucesso-nome></span>!</p>
+            <p>Estamos abrindo o WhatsApp com a sua mensagem. É só enviar.</p>
+            <p><a data-sucesso-link href="https://wa.me/5511921578660">Abrir o WhatsApp</a></p>
+            <p><button type="button" class="link" data-nova-cotacao>Fazer outra cotação</button></p>
+          </div>
+
+          <p class="cartao__alt">Prefere conversar direto? <a data-wa="vendas" data-wa-msg="Olá! Quero uma cotação do plano odontológico Hapvida." href="https://wa.me/5511921578660?text=Ol%C3%A1!%20Quero%20uma%20cota%C3%A7%C3%A3o%20do%20plano%20odontol%C3%B3gico%20Hapvida.">Chamar no WhatsApp</a></p>
+        </div>
+      </div>
+
+      <ul class="hero__garantias lista-check">
+        <li>Cotação gratuita e sem compromisso</li>
+        <li>Pode ser contratado sozinho ou junto com o plano de saúde</li>
+        <li>Cobertura mínima da ANS para odontologia</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="provas" data-provas hidden aria-label="Números da CRIE">
+    <div class="wrap">
+      <ul class="provas__lista">
+        <li data-prova="clientes" hidden><strong data-prova-valor></strong> clientes atendidos</li>
+        <li data-prova="notaGoogle" hidden>Nota <strong data-prova-valor></strong> no Google</li>
+        <li data-prova="economiaMedia" hidden>Economia média de <strong data-prova-valor></strong>, segundo nossos clientes</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="faixa" aria-labelledby="cobre">
+    <div class="wrap">
+      <h2 id="cobre">O que o plano odontológico cobre</h2>
+      <p class="intro">A cobertura mínima da ANS para planos odontológicos inclui, entre outros:</p>
+      <ul class="lista-check cobertura">
+        <li>Consultas e urgências odontológicas</li>
+        <li>Limpeza e aplicação de flúor</li>
+        <li>Restaurações (obturações)</li>
+        <li>Tratamento de canal</li>
+        <li>Extrações</li>
+        <li>Tratamento de gengiva</li>
+        <li>Radiografias</li>
+      </ul>
+      <p class="nota">Coberturas extras, rede de atendimento e carências dependem do plano escolhido e aparecem na cotação.</p>
+    </div>
+  </section>
+
+  <section class="faixa faixa--nevoa" aria-labelledby="como">
+    <div class="wrap">
+      <h2 id="como">Como funciona</h2>
+      <ol class="passos">
+        <li><h3>Você manda seus dados</h3><p>Nome, WhatsApp e quantas pessoas vão entrar no plano.</p></li>
+        <li><h3>A CRIE responde no WhatsApp</h3><p>Um corretor envia os valores para o número de pessoas e o tipo de contratação.</p></li>
+        <li><h3>Você contrata pelo celular</h3><p>Escolheu o plano? A gente acompanha a proposta até a liberação.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="faixa" aria-labelledby="saude">
+    <div class="wrap chamada">
+      <div>
+        <h2 id="saude">Quer plano de saúde também?</h2>
+        <p>A cotação pode incluir o plano de saúde Hapvida, com rede própria de hospitais e prontos atendimentos.</p>
+      </div>
+      <a class="botao botao--contorno" href="/">Ver o plano de saúde</a>
+    </div>
+  </section>
+
+  <section class="faixa faixa--nevoa" data-depoimentos hidden aria-labelledby="depoimentos">
+    <div class="wrap">
+      <h2 id="depoimentos">Quem contratou com a CRIE</h2>
+      <div class="depoimentos" data-depoimentos-lista></div>
+    </div>
+  </section>
+
+  <section class="faixa" aria-labelledby="perguntas">
+    <div class="wrap faq">
+      <h2 id="perguntas">Perguntas frequentes</h2>
+      <details>
+        <summary>Quanto custa?</summary>
+        <p>Depende do plano e do número de pessoas. Com esses dados, a cotação já chega com o valor certo.</p>
+      </details>
+      <details>
+        <summary>Posso contratar só o plano odontológico?</summary>
+        <p>Sim. Ele pode ser contratado sozinho ou junto com o plano de saúde.</p>
+      </details>
+      <details>
+        <summary>Dá para incluir a família?</summary>
+        <p>Sim. Informe no formulário quantas pessoas vão entrar e a cotação já vem com todas.</p>
+      </details>
+      <details>
+        <summary>Tem carência?</summary>
+        <p>Para urgências, a carência máxima é de 24 horas, por lei. Os demais prazos dependem do plano e aparecem na cotação, antes de você contratar.</p>
+      </details>
+      <details>
+        <summary>Funciona para empresa e MEI?</summary>
+        <p>Sim. Pelo CNPJ dá para contratar para você e para a sua equipe. Na cotação, conferimos as regras para o seu caso.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="final escuro" aria-labelledby="final">
+    <div class="wrap chamada">
+      <div>
+        <h2 id="final">Veja quanto fica o seu plano odontológico</h2>
+        <p>A cotação é gratuita e chega no seu WhatsApp.</p>
+      </div>
+      <a class="botao botao--laranja" href="#cotacao">Fazer minha cotação</a>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape__grade">
+    <div>
+      <p class="rodape__marca">CRIE Assessoria</p>
+      <p>Rua Idelfonso Albano, 1736 (altos)<br>Fortaleza – CE<br>CNPJ 53.258.050/0001-30</p>
+      <p class="rodape__autorizado">Representante de vendas autorizado da Hapvida</p>
+      <!-- Registro ANS do produto odontológico: confirme o número com a Hapvida e descomente.
+      <p>Operadora: Hapvida, ANS nº 000000</p> -->
+    </div>
+    <div>
+      <p class="rodape__titulo">Já é cliente?</p>
+      <p>Segunda via de boleto, ajuda com imposto de renda e outras dúvidas no WhatsApp de atendimento.</p>
+      <a class="rodape__zap" data-wa="atendimento" data-wa-msg="Olá! Já sou cliente e preciso de ajuda." href="https://wa.me/5585991423551?text=Ol%C3%A1!%20J%C3%A1%20sou%20cliente%20e%20preciso%20de%20ajuda.">(85) 99142-3551</a>
+    </div>
+    <nav aria-label="Páginas do site">
+      <p class="rodape__titulo">Páginas</p>
+      <ul>
+        <li><a href="/">Plano de saúde</a></li>
+        <li><a href="/odonto">Plano odontológico</a></li>
+        <li><a href="/politica-de-privacidade">Política de privacidade</a></li>
+        <li hidden><button type="button" class="link" data-abrir-cookies>Preferências de cookies</button></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap rodape__base"><p>© 2026 CRIE Assessoria</p></div>
+</footer>
+
+<div class="barra-fixa" data-barra hidden>
+  <a class="botao botao--laranja" href="#cotacao">Fazer minha cotação</a>
+</div>
+
+<div class="cookies" id="cookies" role="region" aria-label="Aviso de cookies" hidden>
+  <p>Podemos usar cookies da Meta para medir nossos anúncios. Eles só são ativados se você aceitar. <a href="/politica-de-privacidade#cookies">Saiba mais</a></p>
+  <div class="cookies__botoes">
+    <button type="button" class="botao botao--escuro botao--pequeno" id="cookies-aceitar">Aceitar</button>
+    <button type="button" class="botao botao--contorno botao--pequeno" id="cookies-recusar">Recusar</button>
+  </div>
+</div>
+</body>
+</html>

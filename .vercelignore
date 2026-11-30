@@ -1,0 +1,9 @@
+# Arquivos que não vão para o Vercel
+node_modules
+.git
+.gitignore
+README.md
+*.md
+.DS_Store
+.env*
+tests
