@@ -91,6 +91,21 @@ a:hover { text-decoration-thickness: 2px; }
 .hero h1 { max-width: 15ch; font-size: clamp(2.1rem, 1.25rem + 3.4vw, 3.5rem); font-weight: 800; letter-spacing: -0.025em; }
 .hero__lead { max-width: 34rem; margin-top: 16px; font-size: 1.15rem; color: var(--texto-claro); }
 .hero__pf { margin-top: 10px; color: var(--texto-claro-2); }
+.hero__foto {
+  margin: 22px 0 0;
+  border-radius: var(--raio-grande);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 22px 44px -22px rgba(3, 10, 24, 0.65);
+  background: rgba(255, 255, 255, 0.04);
+}
+.hero__foto img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 22%;
+}
 
 .preco { display: inline-grid; gap: 2px; margin-top: 22px; padding: 14px 18px; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: var(--raio); }
 .preco__rotulo { font-size: 0.9rem; color: var(--texto-claro-2); }
